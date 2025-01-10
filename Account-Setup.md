@@ -10,7 +10,13 @@
 ```
 docker --version
 ```
-### 2. Run Docker container
+
+### 2. Login using the following (since the command 'docker login' did not work for me):
+```
+docker login -u <username>
+```
+
+### 3. Run Docker container
 Pull the image by running:
 ```
 docker pull risserlin/bcb420-base-image:winter2024
