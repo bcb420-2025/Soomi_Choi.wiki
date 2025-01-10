@@ -1,0 +1,1 @@
+This will be the BCB420 course journal for Soomi Choi.
