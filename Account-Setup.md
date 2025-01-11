@@ -23,7 +23,7 @@ Pull the image by running:
 docker pull risserlin/bcb420-base-image:winter2024
 ```
 
-## 3. Create a New Docker Image & Container
+## 3. Create a New Docker Image
 
 ### 1. Create & Edit a Dockerfile
 In the '/docker-proj' directory, create a Dockerfile with:
