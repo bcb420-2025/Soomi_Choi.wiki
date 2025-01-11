@@ -99,7 +99,7 @@ skipping /var/run/s6/container_environment/RSTUDIO_VERSION
 ### 7. Access RStudio
 Once the container is running, open [http://localhost:8787/](http://localhost:8787/) in web browser.
 - **Username**: rstudio
-- **Password**: <password>
+- **Password**: \<password\>
 
 ### 8. Write Codes & Execute them in RStudio
 <img width="487" alt="Screenshot 2025-01-11 at 5 35 09 PM" src="https://github.com/user-attachments/assets/22d885e1-9477-4e0f-b836-682c1c3fd3e4" />
