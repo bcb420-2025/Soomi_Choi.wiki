@@ -1,4 +1,4 @@
-## Account & Docker Setup
+# Account & Docker Setup
 
 ## 1. Account Setup
 - Submitted an issue and set up my **Student Wiki Page** in the repo.
