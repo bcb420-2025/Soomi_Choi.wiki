@@ -8,3 +8,4 @@
 ## Journal Entries
 - [Entry 1. Account & Docker Setup](https://github.com/bcb420-2025/Soomi_Choi/wiki/Entry-1.-Account-&-Docker-Setup)
 - [Entry 2. R Basics](https://github.com/bcb420-2025/Soomi_Choi/wiki/Entry-2.-R-Basics)
+- [Entry 3. Dataset Selection](https://github.com/bcb420-2025/Soomi_Choi/wiki/Entry-3.-Dataset-Selection)
