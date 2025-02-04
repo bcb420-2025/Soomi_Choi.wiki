@@ -1,11 +1,11 @@
 # Dataset Selection
 
-## Objective
+## 1. Objective
 To outline the process of obtaining an **RNA-seq Dataset** for Assignment 1, focusing on **inflammation in the gut**
 
 ---
 
-## Background
+## 2. Background
 I'm interested in exploring transcriptomic changes in immune responses outside of cancer studies
 
 The dataset selection was based on the following criteria:
@@ -17,7 +17,7 @@ The dataset selection was based on the following criteria:
 
 ---
 
-## Search Process
+## 3. Search Process
 
 1. Navigated to [GEO Database](https://www.ncbi.nlm.nih.gov/geo/)
 2. Used the following search query:
@@ -32,7 +32,7 @@ After filtering, I found **GSE263125**
 
 ---
 
-## Dataset Overview
+## 4. Dataset Overview
 - **Accession Number**: [GSE263125](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263125)
 - **Title**: Macrophage-induced enteric neurodegeneration leads to motility impairment during gut inflammation
 - **Organism**: Homo sapiens
@@ -40,7 +40,7 @@ After filtering, I found **GSE263125**
 - **Publication Date**: Dec 31, 2024
 - **Number of Samples**: 23
 
-## Next Steps
+## 5. Next Steps
 1. Download the dataset
 2. Review metadata
 3. Verify sample grouping & conditions
@@ -48,5 +48,5 @@ After filtering, I found **GSE263125**
 
 ---
 
-## Conclusion
+## 6. Conclusion
 Waiting for Instructor's approval on the selected dataset
