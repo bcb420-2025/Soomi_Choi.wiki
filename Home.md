@@ -1,2 +1,10 @@
-Hi, I'm Soomi Choi, and this page is for the course BCB420 for 2025.
-This Wiki serve as a course journal, documenting assignments, and tasks throughout the course.
+## Welcome to Soomi Choi's Wiki :)
+
+## About Me
+- **Name**: Soomi Choi
+- **Email**: soomi.choi@mail.utoronto.ca
+- **Program**: Bioinformatics & Computational Biology Specialist, Computer Science Minor
+
+## Journal Entries
+[Entry 1. Account & Docker Setup](https://github.com/bcb420-2025/Soomi_Choi/wiki/Entry-1.-Account-&-Docker-Setup)
+[Entry 2. R Basics](https://github.com/bcb420-2025/Soomi_Choi/wiki/Entry-2.-R-Basics)
