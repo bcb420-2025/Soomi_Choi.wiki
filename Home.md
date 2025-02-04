@@ -1,4 +1,4 @@
-## Welcome to Soomi Choi's Wiki
+# Welcome to Soomi Choi's Wiki
 
 ## About Me
 - **Name**: Soomi Choi
