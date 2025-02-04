@@ -1,4 +1,4 @@
-## R Basics
+# R Basics
 
 ## 1. Installing & Setting Up R
 - Installed R & RStudio
