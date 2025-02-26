@@ -24,7 +24,7 @@
 
 ## 4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
 
-You can access **Import** through its [official website](https://www.dev.immport.org/home)
+You can access **ImmPort** through its [official website](https://www.dev.immport.org/home)
 
 ## 5. How is the data formatted and released? Does it exist in some sort of standard file format?
 
