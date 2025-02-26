@@ -45,6 +45,6 @@ You can access **Import** through its [official website](https://www.dev.immport
 - **Cytokine IDs**: For cytokine-related gene annotations.
 - **Clinical Trial IDs**: For datasets related to vaccine trials and disease treatments.
 
-## Summary
+## 7. Summary
 
 **ImmPort** is a comprehensive and dynamic resource that provides a wealth of data related to immunology and inflammation. It offers gene expression data, disease associations, immune response annotations, and more, supporting research in a variety of fields such as autoimmune diseases, allergies, infections, and cancer. With its regular updates and diverse data types, ImmPort is an invaluable tool for understanding the genetic and functional basis of immune responses.
