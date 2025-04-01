@@ -11,4 +11,5 @@
 - [Entry 3. Dataset Selection](https://github.com/bcb420-2025/Soomi_Choi/wiki/Entry-3.-Dataset-Selection)
 - [Entry 4. Annotation Sources](https://github.com/bcb420-2025/Soomi_Choi/wiki/Entry-4.-Annotation-Sources)
 - [Entry 5. G:Profiler](https://github.com/bcb420-2025/Soomi_Choi/wiki/Entry-5.-G:Profiler)
+- [Entry 5. GSEA](https://github.com/bcb420-2025/Soomi_Choi/wiki/Entry-6:-GSEA)
 - [Entry 7. A3](https://github.com/bcb420-2025/Soomi_Choi/wiki/Entry-7.-A3)
