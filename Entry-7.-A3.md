@@ -1,6 +1,6 @@
 # Assignment 3
 
-**Date:** `r Sys.Date()`  
+**Date:** Apr 1, 2025
 **Assignment:** Non-thresholded Gene Set Enrichment & Cytoscape Visualization  
 **Student:** Soomi Choi
 
